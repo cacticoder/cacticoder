@@ -2,7 +2,7 @@
 
 🔬 Science Researcher (Pulp & Fibers, Laboratory Testing) | 💻 Coder | 🤖 Aspiring AI Scientist
 
-I work in **pulp and fibers research**, running laboratory testing and analysis in that field, while also pursuing a **Master's in Information Systems (MIS)**. I'm exploring Machine Learning, AI Engineering, and LLM applications — with a growing interest in **bioinformatics** — as I bridge my background in science research with software and AI.
+I'm in the pulp and fibers research side of things, doing the lab work and analysis. I'm also taking up MSc in Information Systems (MIS) and my interest is currently in Machine Learning, AI Engineering and LLMs (large language models) with a bit of a side interest in bioinformatics as a way of combining my science research background with software and AI.
 
 ## 🧪 Research Background
 
